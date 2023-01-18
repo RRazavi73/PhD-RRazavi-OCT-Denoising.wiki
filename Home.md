@@ -1,2 +1,2 @@
-# **Study of Atomic Representation: Combining Appropriate Atoms for OCT Images**
+## **Study of Atomic Representation: Combining Appropriate Atoms for OCT Images**
 
