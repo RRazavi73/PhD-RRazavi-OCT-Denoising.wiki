@@ -4,7 +4,7 @@
 
 **Atomic Representation**
 
-In this section, we will discuss the decomposition of an OCT image using different non-data-adaptive transforms. The atomic representation of the image is obtained as a basis or frame representation, where all information of the image is then contained in the obtained basis or frame coefficients [^1]. 
+In this section, we will discuss the decomposition of an OCT image using different non-data-adaptive transforms. The atomic representation of the image is obtained as a basis or frame representation, where all information of the image is then contained in the obtained basis or frame coefficients [1]. 
 
 The non-data-adaptive transforms are defined by fixed basis or frame functions and are commonly used for sparse representation applications. 
 The Discrete Cosine Transform (DCT) [^2] is able to present also periodic high-frequency data efficiently.
